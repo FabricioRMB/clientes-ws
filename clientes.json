@@ -1,0 +1,22 @@
+[
+ {
+   "id": "001",
+   "nombre": "Luis Fernández",
+   "direccion": "Avenida Arequipa 890",
+   "celular": "99999999",
+   "tipo:cliente": "Premiun"
+ },
+ {
+   "id": "002",
+   "nombre": "Rosa Soto",
+   "direccion": "Jr. Lima 450",
+   "celular": "88888888",
+   "tipo:cliente": "Normal"
+ },
+ {
+   "id": "003",
+   "nombre": "Carlos Rivas",
+   "direccion": "Av. ejercito 1200",
+   "celular": "77777777",
+   "tipo:cliente": "Premiun"
+ },
